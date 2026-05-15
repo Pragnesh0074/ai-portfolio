@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pragnesh AI Portfolio
 
-## Getting Started
+A modern, high-performance developer portfolio showcasing expertise in **Fullstack AI/ML Development**, **RAG Architectures**, and **Autonomous Agent Workflows**.
 
-First, run the development server:
+![AI Portfolio Preview](public/next.svg) <!-- Placeholder for actual preview image -->
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This portfolio is designed to demonstrate a deep understanding of building practical, production-ready AI systems. It features a sleek, 3D-enhanced interface built with modern web technologies, highlighting my ability to bridge the gap between complex AI models and user-centric applications.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Frontend & Design
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router)
+- **Library:** [React 19](https://react.dev/)
+- **Styling:** Vanilla CSS with a focus on modern aesthetics (Glassmorphism, CSS Variables)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/) for fluid transitions and micro-interactions
+- **3D Graphics:** [Three.js](https://threejs.org/) & [React Three Fiber](https://r3f.docs.pmnd.rs/) for immersive backgrounds
 
-## Learn More
+### AI & Machine Learning
+- **Orchestration:** LangChain, LangGraph
+- **Models:** OpenAI GPT-4o, Hugging Face Transformers
+- **Vector Databases:** ChromaDB, FAISS
+- **Automation:** n8n, Python-based workflows
 
-To learn more about Next.js, take a look at the following resources:
+## ✨ Key Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Immersive 3D Background:** Interactive Three.js particles and mesh gradients.
+- **Responsive Architecture:** Fully optimized for all device sizes with a mobile-first approach.
+- **Glassmorphism UI:** Premium, modern aesthetic using advanced CSS techniques.
+- **Project Showcase:** Detailed cards for RAG systems, AI Agents, and Automation tools.
+- **Performance Optimized:** Built on Next.js for lightning-fast load times and SEO excellence.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Project Highlights
 
-## Deploy on Vercel
+- **Document QA System:** Enterprise-ready retrieval system with semantic search and source-aware grounding.
+- **Autonomous AI Agent:** A tool-using agent that breaks down complex tasks using ReAct patterns.
+- **Mail Automation Agent:** Smart inbox assistant for classification and context-aware drafting.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Getting Started
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To run this project locally:
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/Pragnesh0074/ai-portfolio.git
+    cd ai-portfolio
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server:**
+    ```bash
+    npm run dev
+    ```
+
+4.  **Open in browser:**
+    Visit [http://localhost:3000](http://localhost:3000)
+
+## 🌐 Deployment
+
+This project is ready for deployment on **Vercel**. Simply connect your GitHub repository to Vercel and it will handle the build and hosting automatically.
+
+---
+
+Built with ❤️ by [Pragnesh Vagadiya](https://www.linkedin.com/in/pragneshvagadiya)
